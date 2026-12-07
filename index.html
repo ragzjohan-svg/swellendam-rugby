@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swellendam Rugby</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta name="theme-color" content="#16295e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Swellendam Rugby">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>
+html,body{margin:0;height:100%;background:#0a1c50;color:#cdd8ff;font:16px Arial,sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+img{width:140px;height:140px;border-radius:28px}
+a{color:#f6bd3a}
+</style></head><body>
+<img src="../icon-192.png" alt="">
+<p>Opening Swellendam Rugby…</p>
+<p><a href="https://script.google.com/macros/s/AKfycbzXsUkGC3LBB2_loMYITcwUK6zjy_8tR5dvBYDcxOU4mh1HSB2S2mbqdFcJeQQ1kO9d/exec">Tap here if it does not open</a></p>
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('../sw.js', { scope: './' }).catch(function () {}); }
+setTimeout(function () { location.replace("https://script.google.com/macros/s/AKfycbzXsUkGC3LBB2_loMYITcwUK6zjy_8tR5dvBYDcxOU4mh1HSB2S2mbqdFcJeQQ1kO9d/exec"); }, 400);
+</script>
+</body></html>
