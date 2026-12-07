@@ -1,0 +1,17 @@
+{
+  "id": "/swellendam-rugby/",
+  "name": "Swellendam Rugby",
+  "short_name": "Swellendam Rugby",
+  "description": "Swellendam High School rugby coaches' app",
+  "start_url": "/swellendam-rugby/",
+  "scope": "/swellendam-rugby/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1c50",
+  "theme_color": "#16295e",
+  "icons": [
+    { "src": "icon-192.png?v=2", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
